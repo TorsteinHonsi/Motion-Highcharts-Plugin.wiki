@@ -9,30 +9,30 @@ Import `motion.js` after you import Highcharts, Highmaps or Highstock:
 <script src="path/or/url/to/motion.js"></script>
 ```
 
-## 2. Add Motion Options
-Add a `motion: {}` option object to your chart options:
+## 2. Add Motion Options (Optional)
+Add a `motion: {}` option object to your chart options. All settings are optional:
 ```javascript
 ...
 motion: {
-    enabled: true, // optional. Defaults to true
-    labels: [  // required. [Mixed]
+    enabled: true, // bool. Defaults to true
+    labels: [  // [Mixed]. Defaults to undefined and instead displays index
         2000, 2001, 2002, 2003, 2004, 2005,
         2006, 2007, 2008, 2009, 2010
     ],
-    series: 0, // required. The series which holds points to update. Integer or Array of integers
-    axisLabel: 'year', // optional. name-attribute of motion slider. Defaults to 'year'
-    autoPlay : true, // optional. Defaults to false
-    updateInterval: 10, // optional. Defaults to 10
-    magnet: { // optional
-        round: 'floor', // optional. Math.round type. ceil / floor / round. Defaults to 'round'
-        step: 0.02 // optional. Defaults to 0.01
+    series: 0, // [int] or int. The series which holds points to update. Defaults to 0
+    axisLabel: 'year', // string. Name-attribute of motion slider. Defaults to 'year'
+    autoPlay : true, // bool. Defaults to false
+    updateInterval: 10, // int. Defaults to 10
+    magnet: {
+        round: 'floor', // string. Math.round type. ceil / floor / round. Defaults to 'round'
+        step: 0.02 // number. Defaults to 0.01
     }
 },
 ...
 ```
 
 ## 3. Add Motion Data
-Add a `data: []` array to each point with values to iterate through in ascending order:
+Add a `sequence: []` array to each point with values to iterate through in ascending order:
 ```javascript
 ...
 series: [{
@@ -40,10 +40,10 @@ series: [{
     data: [
         {
             y: 1,
-            data: [1, 5, 2, 7, 7, 1, 6, 9, 2, 5, 1]
+            sequence: [1, 5, 2, 7, 7, 1, 6, 9, 2, 5, 1]
         }, {
             y: 3,
-            data: [5, 5, 7, 7, 3, 8, 9, 9, 1, 7, 3]
+            sequence: [5, 5, 7, 7, 3, 8, 9, 9, 1, 7, 3]
         }
     ]
 },
