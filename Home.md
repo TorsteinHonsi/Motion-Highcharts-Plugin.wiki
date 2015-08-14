@@ -1,26 +1,26 @@
-Welcome to the Timeline-Highcharts-Plugin wiki!
+Welcome to the Motion-Highcharts-Plugin wiki!
 # Usage
 To start using the plugin, follow these three steps:
 
-## 1. Import Timeline Script
-Import `timeline.js` after you import Highcharts, Highmaps or Highstock:
+## 1. Import Motion Script
+Import `motion.js` after you import Highcharts, Highmaps or Highstock:
 ```html
 <script src="http://code.highcharts.com/highcharts.js"></script>
-<script src="path/or/url/to/timeline.js"></script>
+<script src="path/or/url/to/motion.js"></script>
 ```
 
-## 2. Add Timeline Options
-Add a `timeline: {}` option object to your chart options:
+## 2. Add Motion Options
+Add a `motion: {}` option object to your chart options:
 ```javascript
 ...
-timeline: {
+motion: {
     enabled: true, // optional. Defaults to true
     labels: [  // required. [Mixed]
         2000, 2001, 2002, 2003, 2004, 2005,
         2006, 2007, 2008, 2009, 2010
     ],
     series: 0, // required. The series which holds points to update. Integer or Array of integers
-    axisLabel: 'year', // optional. name-attribute of timeline slider. Defaults to 'year'
+    axisLabel: 'year', // optional. name-attribute of motion slider. Defaults to 'year'
     autoPlay : true, // optional. Defaults to false
     updateInterval: 10, // optional. Defaults to 10
     magnet: { // optional
@@ -31,7 +31,7 @@ timeline: {
 ...
 ```
 
-## 3. Add Timeline Data
+## 3. Add Motion Data
 Add a `data: []` array to each point with values to iterate through in ascending order:
 ```javascript
 ...
@@ -52,13 +52,13 @@ series: [{
 And that should be it!
 
 # Controls
-Timeline currently supports the following controls:
+Motion currently supports the following controls:
 * play/pause clicking the play/pause button
 * play/pause by hitting space
-* play by calling `Highcharts.charts[0].timeline.play()`
-* pause by calling `Highcharts.charts[0].timeline.pause()`
-* reset by calling `Highcharts.charts[0].timeline.reset()`
-* navigating the timeline by dragging the slider thumb
-* navigating the timeline by hitting the left and right arrow keys
+* play by calling `Highcharts.charts[0].motion.play()`
+* pause by calling `Highcharts.charts[0].motion.pause()`
+* reset by calling `Highcharts.charts[0].motion.reset()`
+* navigating the motion slider by dragging the slider thumb
+* navigating the motion slider by hitting the left and right arrow keys
 
-**NB!** To make key input work, make sure the timeline is in focus by selecting it first
+**NB!** To make key input work, make sure the motion controls are in focus by selecting it first
