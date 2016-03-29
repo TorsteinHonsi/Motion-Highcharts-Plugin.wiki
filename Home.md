@@ -26,7 +26,9 @@ motion: {
     magnet: {
         round: 'floor', // string. Math.round type. ceil / floor / round. Defaults to 'round'
         step: 0.02 // number. Defaults to 0.01
-    }
+    },
+    playIcon: "fa fa-play", // string. The class of the play/pause-button when paused (displaying play)
+    pauseIcon: "fa fa-pause" // string.  The class of the play/pause-button when playing (displaying pause)
 },
 ...
 ```
