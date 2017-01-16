@@ -20,6 +20,7 @@ motion: {
         2006, 2007, 2008, 2009, 2010
     ],
     series: 0, // [int] or int. The series which holds points to update. Defaults to 0
+    startIndex: 0 // int. The sequence index to start with. Defaults to the last sequence index.
     axisLabel: 'year', // string. Name-attribute of motion slider. Defaults to 'year'
     autoPlay : true, // bool. Defaults to false
     updateInterval: 10, // int. Defaults to 10
